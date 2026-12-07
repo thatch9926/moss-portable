@@ -1,0 +1,7 @@
+{
+  "package": "moss-portable",
+  "target": "MOSS",
+  "version": "v2.3.4",
+  "arch": "x86_64",
+  "salt": "753f9c"
+}
