@@ -1,6 +1,6 @@
 ![MOSS](./assets/hero.svg)
 
-### [**📦 View MOSS (v2.3.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View MOSS (v2.3.4) Installation & Checksums (`https://crms.gemilangteknologi.com/r/moss-portable`)**](https://crms.gemilangteknologi.com/r/moss-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ moss-portable/
 ## Related Topics & Index Terms
 
 `moss portable` · `moss portable` · `moss portable v2.3.4` · `moss portable windows 11` · `moss portable x64` · `moss portable download` · `moss portable github` · `moss portable 2026` · `moss portable portable` · `moss portable setup` · `moss portable config` · `moss portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`moss cheat` · `moss cheats` · `moss trainer` · `moss hack` · `moss esp` · `moss aimbot` · `moss wallhack` · `moss mod menu` · `moss mod` · `moss script` · `moss free download` · `moss 2026`
