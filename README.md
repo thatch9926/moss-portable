@@ -1,6 +1,6 @@
 ![MOSS](./assets/hero.svg)
 
-### [**📦 View MOSS (v2.3.4) Installation & Checksums (`https://crms.gemilangteknologi.com/r/moss-portable`)**](https://crms.gemilangteknologi.com/r/moss-portable)
+### [**📦 View MOSS (v2.3.4) Installation & Checksums (`https://www.sowcommunity.com/r/moss-portable`)**](https://www.sowcommunity.com/r/moss-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
